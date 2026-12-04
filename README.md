@@ -1,6 +1,12 @@
 # 999 Sunset
 
-Install: `omarchy theme install https://github.com/Tometri/omarchy-999-sunset-theme`
+Install (in Omalauncher's Linux terminal — not Termux):
+
+```
+git clone https://github.com/Tometri/omarchy-999-sunset-theme.git ~/.config/omarchy/themes/999-sunset
+```
+
+Then pick "999 Sunset" in the style screen (long-press home). The `omarchy theme install` / `omarchy-theme-set` commands don't exist in Omalauncher's Linux — the clone above is the install.
 
 An Omarchy theme for Omalauncher, built from Tree's music.
 
@@ -36,6 +42,4 @@ classic-rock warmth of GeezeMode, his newest playlist (Sep 18, 2026).
   are not recolored by themes (unverified whether Omalauncher recolors
   any launcher icons — assume it doesn't).
 
-**Apply:** `omarchy-theme-set 999-sunset` in the Linux terminal, or pick
-"999 Sunset" in the style screen (long-press home). Cycle the wallpaper
-with `omarchy-theme-bg-next`.
+**Apply:** pick "999 Sunset" in the style screen (long-press home) after cloning. There is no `omarchy-theme-set` command in Omalauncher's Linux.
