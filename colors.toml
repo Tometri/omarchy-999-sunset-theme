@@ -1,0 +1,42 @@
+# 999 Sunset — an Omarchy/Omalauncher theme
+# Built from Tree's SoundCloud: Juice WRLD / City Morgue dark core,
+# with the sunset accents of his city-pop + synthwave lane.
+#
+# Palette story:
+# - background/foreground: near-black violet, lavender-white text.
+#   The late-night leak-listening dark — Juice WRLD (689 likes, 17% of
+#   everything) and the City Morgue family (~218 likes) live here.
+# - accent / red: neon pink-red #ff2e63. The 999 energy, the Lucid
+#   Dreams / "Drag Me To Hell" red glow on the wallpaper.
+# - yellow/orange: sunset gold #ffb454. GeezeMode classic rock (his
+#   newest playlist, Sep 18 2026) and the city-pop sun — Anri,
+#   Miki Matsubara "Stay With Me", Akina Nakamori.
+# - cyan: neon teal #22d3ee. Future funk / synthwave / vaporwave lane
+#   (GUNSHIP, Astrophysics, Nujabes) — the chrome-ocean glow.
+# - magenta: emo-rap haze purple.
+# All values are quoted #RRGGBB, all 22 keys present (Omarchy requires all).
+
+accent               = "#ff2e63"
+cursor               = "#f5f0ff"
+foreground           = "#e6e1f2"
+background           = "#0d0b12"
+selection_foreground = "#0d0b12"
+selection_background = "#ff2e63"
+
+# 16-color terminal palette (ANSI 0-15)
+color0  = "#0d0b12"  # black
+color1  = "#ff3b5c"  # red
+color2  = "#57d977"  # green
+color3  = "#ffb454"  # yellow (sunset gold)
+color4  = "#7a8cff"  # blue
+color5  = "#e879f9"  # magenta
+color6  = "#22d3ee"  # cyan (neon teal)
+color7  = "#d8d3e8"  # white
+color8  = "#4a4358"  # bright black
+color9  = "#ff6b81"  # bright red
+color10 = "#7ee787"  # bright green
+color11 = "#ffd479"  # bright yellow
+color12 = "#93a8ff"  # bright blue
+color13 = "#f0a6ff"  # bright magenta
+color14 = "#67e8f9"  # bright cyan
+color15 = "#f2eefc"  # bright white
